@@ -1,0 +1,43 @@
+# Тимчасові файли Flutter та Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Налаштування Android
+.gradle/
+local.properties
+**/Android/Sdk
+*.keystore
+*.jks
+*.p12
+*.pem
+*.der
+captures/
+
+# Налаштування iOS
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+**/Pods/
+DerivedData/
+*.moved-aside
+*.xcuserstate
+
+# Налаштування IDE (VS Code, Android Studio, IntelliJ)
+.idea/
+*.iml
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Логи та системні файли
+node_modules/
+.DS_Store
+*.log
+doc/api/
